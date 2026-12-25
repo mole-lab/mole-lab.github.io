@@ -22,4 +22,4 @@ hugo server -D   # 초안 포함 미리보기
 ## 배포
 
 `main`에 push하면 GitHub Actions가 빌드해 GitHub Pages로 배포한다.
-레포 Settings → Pages → Source가 "GitHub Actions"여야 한다.
+레포 Settings → Pages → Source는 "GitHub Actions"로 설정돼 있다.
